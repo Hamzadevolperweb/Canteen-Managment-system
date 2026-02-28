@@ -1,0 +1,222 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Font & Body Styling */
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  background: linear-gradient(to right, rgba(255, 87, 51, 0.8), rgba(255, 140, 0, 0.8));
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Background Image Slider */
+.background-slider {
+  background: url('Project_pictures.png') no-repeat center center fixed;
+  background-size: cover;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  z-index: -1;
+  animation: backgroundChange 12s infinite;
+  transition: background 3s ease-in-out;
+  filter: brightness(0.6);
+}
+
+@keyframes backgroundChange {
+  0% { background-position: center top; }
+  50% { background-position: center center; }
+  100% { background-position: center bottom; }
+}
+
+/* Header */
+header {
+  background: rgba(255, 69, 0, 0.95);
+  text-align: center;
+  padding: 20px 10px;
+  color: white;
+  position: relative;
+  z-index: 10;
+}
+
+.logo {
+  width: 80px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+header h1 {
+  font-size: 28px;
+  margin: 10px 0;
+}
+
+/* Moving Marquee */
+.moving-text {
+  font-size: 16px;
+  padding: 5px;
+  background: rgba(0, 0, 0, 0.3);
+  color: #fff;
+  font-weight: bold;
+}
+
+/* Navigation */
+nav ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  list-style: none;
+  background: #e63900;
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+nav ul li {
+  margin: 10px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.4s ease;
+  padding: 8px 15px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+nav ul li a:hover {
+  background: #fff;
+  color: #e63900;
+  transform: scale(1.1);
+}
+
+/* Attendance Form Section */
+.attendance-form-section {
+  max-width: 500px;
+  margin: 50px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  animation: fadeInScale 1.5s ease-in-out;
+  text-align: left;
+  z-index: 1;
+  position: relative;
+}
+
+.attendance-form-section h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #e63900;
+}
+
+form label {
+  font-weight: bold;
+  margin: 10px 0 5px;
+  display: block;
+}
+
+form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  transition: 0.3s;
+}
+
+form input:focus {
+  border-color: #f39c12;
+  outline: none;
+  box-shadow: 0 0 5px #f39c12;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #16a085;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.4s;
+}
+
+button:hover {
+  background-color: #f39c12;
+  transform: scale(1.05);
+}
+
+/* Attendance Status */
+#attendanceStatus {
+  margin-top: 20px;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 10px;
+  border-radius: 5px;
+  text-align: center;
+  display: none;
+}
+
+#attendanceStatus.confirmed {
+  background-color: #4CAF50;
+  color: white;
+  animation: pulse 1s ease-in-out;
+}
+
+#attendanceStatus.rejected {
+  background-color: #e74c3c;
+  color: white;
+  animation: shake 0.5s ease-in-out;
+}
+
+/* Animations */
+@keyframes fadeInScale {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  50% { transform: translateX(5px); }
+  75% { transform: translateX(-5px); }
+  100% { transform: translateX(0); }
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: #e63900;
+  padding: 10px;
+  color: white;
+  margin-top: 40px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .attendance-form-section {
+    width: 90%;
+    margin: 30px auto;
+  }
+
+  nav ul {
+    flex-direction: column;
+  }
+
+  nav ul li {
+    margin: 5px 0;
+  }
+}

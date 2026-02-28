@@ -1,0 +1,131 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to right, #ff5733, #ff8c00);
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    text-align: center;
+    background: #ff4500;
+    padding: 20px;
+    color: white;
+    font-size: 24px;
+}
+
+/* Navigation Bar */
+nav {
+    background: rgba(255, 69, 0, 0.9);
+    padding: 10px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 15px;
+    padding: 10px;
+    transition: transform 0.3s ease-in-out;
+}
+
+nav ul li:hover {
+    transform: scale(1.1);
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: yellow;
+    text-shadow: 0px 0px 10px rgba(255, 255, 0, 0.7);
+}
+
+/* Marquee Effect */
+.marquee {
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background: #ff5733;
+    padding: 8px;
+    overflow: hidden;
+    white-space: nowrap;
+    animation: marqueeMove 10s linear infinite;
+}
+
+@keyframes marqueeMove {
+    from {
+        transform: translateX(100%);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+/* Scanner Section */
+.update-inventory-section {
+    text-align: center;
+    background: white;
+    padding: 30px;
+    margin: 50px auto;
+    width: 50%;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Scanner Button */
+.scan-button {
+    background: #16a085;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.scan-button:hover {
+    background: #f39c12;
+    transform: scale(1.1);
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .update-inventory-section {
+        width: 80%;
+    }
+
+    nav ul {
+        flex-direction: column;
+    }
+
+    nav ul li {
+        padding: 5px;
+    }
+}
